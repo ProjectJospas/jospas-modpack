@@ -1,0 +1,89 @@
+Arquivos originais, sem nenhuma mudanca, usados pelo Jospas Client.
+
+e6c98694ffc1ab8c.jar  CrashPatch-2.3.3+1.8.9.jar
+  Licenca: LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception
+  Codigo-fonte: https://github.com/Polyfrost/CrashPatch/
+
+856eb227fa4708d5.jar  OneConfig-1.8.9-ornithe-1.13.0.jar
+  Licenca: LicenseRef-LGPL-3.0-with-Additional-Terms-Applicable-to-OneConfig
+  Codigo-fonte: https://github.com/Polyfrost/OneConfig
+
+a037dbeef0fa8022.jar  PolyZoom-1.0.6.jar
+  Licenca: GPL-3.0-only
+  Codigo-fonte: https://github.com/Polyfrost/PolyZoom
+
+2887e1b5c2d37d9d.jar  Sarcio-1.2.2.jar
+  Licenca: LGPL-3.0-or-later
+  Codigo-fonte: https://github.com/QuicksilverMC/Sarcio
+
+d298bd04424b0069.jar  bettergamma-2.5.1+1.8.9.jar
+  Licenca: AGPL-3.0-or-later
+  Codigo-fonte: https://github.com/Deftu/BetterGamma
+
+e15f3b9cfbfcc8ba.jar  chatting-3.2.11+1.8.9.jar
+  Licenca: LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception
+  Codigo-fonte: https://github.com/Polyfrost/Chatting
+
+abf3262b021a6887.jar  damagetint-3.9.0+1.8.9.jar
+  Licenca: LGPL-3.0-only
+  Codigo-fonte: https://github.com/Polyfrost/DamageTint/
+
+9c8986a87d52d13b.jar  evergreenhud-3.10.7+1.8.9.jar
+  Licenca: LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception
+  Codigo-fonte: https://github.com/Polyfrost/EvergreenHUD
+
+0b373454ffd89c90.jar  exploint-1.1.0+mc1.8.9.jar
+  Licenca: LGPL-3.0-only
+  Codigo-fonte: https://codeberg.org/v1/Exploint
+
+abba59557a24f1a8.jar  fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar
+  Licenca: Apache-2.0
+  Codigo-fonte: https://github.com/FabricMC/fabric-language-kotlin/
+
+95f762c83fc0f3a9.jar  ornithe-standard-libraries-0.29.0.jar
+  Licenca: Apache-2.0
+  Codigo-fonte: https://github.com/OrnitheMC/ornithe-standard-libraries
+
+c3342ef5b1033eb0.jar  overflowanimations-5.1.15+1.8.9-fabric.jar
+  Licenca: LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception
+  Codigo-fonte: https://github.com/Polyfrost/OverflowAnimationsV2
+
+c66dfd1bd7c45469.jar  overflowparticles-1.3.0+1.8.9.jar
+  Licenca: LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception
+  Codigo-fonte: https://github.com/Polyfrost/OverflowParticles
+
+a13d86293f3f0072.jar  overlaytweaks-2.0.1+1.8.9-fabric.jar
+  Licenca: LGPL-3.0-only
+  Codigo-fonte: https://codeberg.org/MicrocontrollersDev/OverlayTweaks
+
+c09b9a028665e2a4.jar  polycompose-1.8.9-ornithe-3.3.0.jar
+  Licenca: LicenseRef-LGPL-3.0-with-Additional-Terms-Applicable-to-OneConfig
+  Codigo-fonte: https://github.com/Polyfrost/PolyCompose
+
+9510b1881e7ac5f9.jar  polycrosshair-2.1.1+1.8.9.jar
+  Licenca: LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception
+  Codigo-fonte: https://github.com/Polyfrost/PolyCrosshair
+
+a6c70ab27c3c0cbd.jar  polyhitbox-1.5.1+1.8.9.jar
+  Licenca: LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception
+  Codigo-fonte: https://github.com/Polyfrost/PolyHitbox
+
+8a964aedc06d5d3c.jar  polysprint-1.3.9+1.8.9.jar
+  Licenca: AGPL-3.0-or-later
+  Codigo-fonte: https://github.com/Polyfrost/PolySprint
+
+7f7992723f26b33d.jar  polytime-1.4.0+1.8.9.jar
+  Licenca: LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception
+  Codigo-fonte: https://github.com/Polyfrost/PolyTime
+
+5879d334b1078b52.jar  pylon-0.3.3.jar
+  Licenca: LGPL-3.0-only
+  Codigo-fonte: https://github.com/notdevcody/pylon
+
+8afbdfc39b0f6e90.jar  vanillahud-3.5.27+1.8.9.jar
+  Licenca: LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception
+  Codigo-fonte: https://github.com/Polyfrost/VanillaHUD
+
+6b6557f676a19fe3.zip  Aerox 16x.zip
+  Licenca: MIT
+  Codigo-fonte: https://modrinth.com/project/aerox-16x
